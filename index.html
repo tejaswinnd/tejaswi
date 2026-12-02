@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Tejaswi NNd">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="site-header">
+        <nav class="navbar container">
+            <a class="brand" href="#about">TN<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO / ABOUT -->
+        <section class="hero section container" id="about">
+
+            <div class="hero-content">
+                <p class="eyebrow">HELLO, WORLD 👋</p>
+
+                <span class="branch-badge" id="branchBadge"></span>
+
+                <h1>
+                    I'm <span id="nameText" class="accent-text"></span>
+                </h1>
+
+                <p class="hero-bio" id="bioText"></p>
+
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">
+                        Explore my projects ↗
+                    </a>
+
+                    <a class="button button-secondary" href="#hobbies">
+                        My interests
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-decoration">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="code-card">
+                    <span class="code-dot"></span>
+                    <span class="code-dot"></span>
+                    <span class="code-dot"></span>
+
+                    <p><span class="code-purple">const</span> student = {</p>
+                    <p class="code-indent">
+                        learn: <span class="code-green">"every day"</span>,
+                    </p>
+                    <p class="code-indent">
+                        build: <span class="code-green">"cool things"</span>
+                    </p>
+                    <p>};</p>
+                    <p class="code-cursor">▍</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section container" id="skills">
+
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I WORK WITH</p>
+                <h2>Skills & <span class="accent-text">Tools</span></h2>
+                <p>A growing toolkit for turning ideas into working projects.</p>
+            </div>
+
+            <div class="skills-list" id="skillsList"></div>
+
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section container" id="projects">
+
+            <div class="section-heading">
+                <p class="eyebrow">THINGS I'VE BUILT</p>
+                <h2>Featured <span class="accent-text">Projects</span></h2>
+                <p>A few experiments and projects from my learning journey.</p>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid"></div>
+
+        </section>
+
+        <!-- HOBBIES -->
+        <section class="section container" id="hobbies">
+
+            <div class="section-heading">
+                <p class="eyebrow">WHEN I'M OFFLINE</p>
+                <h2>Hobbies & <span class="accent-text">Interests</span></h2>
+                <p>Things I enjoy exploring outside of code.</p>
+            </div>
+
+            <div class="hobbies-grid" id="hobbiesGrid"></div>
+
+            <div class="add-hobby-panel">
+
+                <label for="hobbyInput">Add another interest</label>
+
+                <div class="add-hobby-controls">
+
+                    <input
+                        id="hobbyInput"
+                        type="text"
+                        placeholder="Try: 🎸 Guitar"
+                        maxlength="50"
+                    >
+
+                    <button
+                        class="button button-primary"
+                        id="addHobbyButton"
+                        type="button">
+                        + Add Hobby
+                    </button>
+
+                </div>
+
+                <p class="input-hint" id="hobbyMessage">
+                    Type an interest and add it to your list.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-content">
+
+            <p>
+                Designed & built by
+                <span class="accent-text" id="footerName"></span>
+            </p>
+
+            <div class="social-links">
+                <a id="githubLink" href="#" target="_blank"
+                    rel="noopener noreferrer">GitHub ↗</a>
+
+                <a id="linkedinLink" href="#" target="_blank"
+                    rel="noopener noreferrer">LinkedIn ↗</a>
+            </div>
+
+            <p class="copyright">
+                © <span id="currentYear"></span> All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
